@@ -1,0 +1,9 @@
+pair,scale,silence_ms,judgments,correct,chose_second,digits_4_to_6
+First,Standard,500,1152,724,640,640
+First,Standard,1000,1152,724,648,648
+First,Reversed,500,1152,714,582,570
+First,Reversed,1000,1152,742,582,570
+Final,Standard,500,1152,617,631,631
+Final,Standard,1000,1152,687,661,661
+Final,Reversed,500,1152,627,559,593
+Final,Reversed,1000,1152,716,630,522
